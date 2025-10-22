@@ -1,0 +1,13 @@
+name: The Swamp
+key: theswamp
+color: green
+emblem: Star_Shine_02
+info:
+  description: >
+    Active daily clan focused on growth, teamwork, and good vibes. We play Clan Wars, help each other improve, and keep things fun and friendly. No drama — just progress.
+  social:
+    - link: https://link.clashroyale.com/invite/clan/en?tag=R0JRV29V&token=xcbbkskg&platform=iOS
+clans:
+  - name: The Swamp
+    tag: R0JRV29V
+    role: Leader
