@@ -1,1 +1,25 @@
+key: ger
+name: Germany Family
+color: red
+emblem: flag_k_03
 
+info:
+  description: >
+    Germany - verrückt und stark!
+    
+    Germany ist mehr als nur ein Clan, Germany ist der Ursprung unserer Familie und unser Flaggschiff. Hier treffen erfahrene Spieler mit Ehrgeiz und Teamgeist aufeinander. Unser Ziel ist klar, gemeinsam wachsen, Kriege dominieren und uns an die Spitze kämpfen. Pure Leidenschaft für Clash Royale mischt sich mit strategischen Spielzügen.
+    
+    Rising Germany und Otto der Weise stehen für zwei junge, aufsteigende Clans mit motivierten Spielern, die zwar eigenständig sind, dem Clan Germany jedoch zur Seite stehen und diesen unterstützen. Jeder Spieler ist Teil des Ganzen und am Erfolg der Familie beteiligt. 
+    
+    Bei uns findest du eine aktive Community und eine familiäre Atmosphäre. Respekt und Zusammenhalt sind uns wichtig. Wir unterstützen uns gegenseitig und feiern unsere Erfolge als Einheit
+    Kämpfe mit uns bis ganz oben! Tritt unserem Discord Server bei und werde Teil unserer Familie
+  social:
+    - discord: https://discord.gg/D5qDFgHvFM
+
+clans:
+  - name: Germany
+    tag: LU2Q2V90
+  - name: Rising Germany
+    tag: RJ08C8CP
+  - name: Otto der Weise
+    tag: R2CV9CQU
